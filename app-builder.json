@@ -1,0 +1,41 @@
+{
+  "app_name": "Tryvoha Alert",
+  "package_name": "tryvoha_alert",
+  "version": "0.1.0",
+  "description": "Air raid alert map of Ukraine for CardputerZero",
+  "store": {
+    "summary": "Live air raid alert map of Ukraine with drone threat counts",
+    "description": "Shows a map of Ukraine and colours every oblast yellow (drone threat) or red (air raid alert) using the free Tryvoha.online API. Pick a region to see how long the alert has lasted and how many strike drones, reconnaissance drones and missiles were reported in the last 24 hours. Mark your own region to get a notification when its alert starts or ends. Includes battery, clock and Wi-Fi signal in the title bar, Ukrainian and English interface, and a settings page. Unofficial: do not rely on it for safety decisions, follow official alert channels.",
+    "categories": [
+      "Lifestyle"
+    ],
+    "screenshots": [
+      "screenshot/main-uk.png",
+      "screenshot/main-en-light.png",
+      "screenshot/list.png"
+    ],
+    "icon": "assets/images/tryvoha_alert.png",
+    "license": "MIT",
+    "source_repo": "TODO: https://github.com/<your-login>/tryvoha-alert",
+    "author": {
+      "github": "TODO-your-github-login",
+      "display_name": "TODO: Your Name"
+    },
+    "share_code": "TODO",
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": true,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    },
+    "locales": {
+      "uk": {
+        "title": "Тривога Україна",
+        "summary": "Жива карта повітряних тривог України з кількістю загроз БпЛА"
+      }
+    }
+  }
+}
